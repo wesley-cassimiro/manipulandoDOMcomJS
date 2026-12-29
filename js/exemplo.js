@@ -1,7 +1,6 @@
 function mostraValor() {
     alert(document.getElementById("textoInformado").value);
     /*
-    
     Outros métodos de busca:
     getElementById()
     getElementsByClassName()
